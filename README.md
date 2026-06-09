@@ -1,6 +1,6 @@
 # Tailwind UI Blocks Downloader
 
-The Main Skill is under the frontend-tailwind-css directory
+# The Main Skill is under the frontend-tailwind-css directory
 
 ## What this does
 
