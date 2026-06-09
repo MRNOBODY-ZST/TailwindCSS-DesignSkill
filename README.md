@@ -1,5 +1,7 @@
 # Tailwind UI Blocks Downloader
 
+The Main Skill is under the frontend-tailwind-css directory
+
 ## What this does
 
 - Crawls `marketing`, `application-ui`, `ecommerce` from `https://tailwindui.starxg.com/plus/ui-blocks`
